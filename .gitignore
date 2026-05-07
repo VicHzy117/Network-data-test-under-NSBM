@@ -1,0 +1,8 @@
+.DS_Store
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
+*.dylib
+Rplots.pdf
